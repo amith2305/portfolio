@@ -117,6 +117,12 @@
         border-bottom-color: var(--accent-2);
       }
 
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1.5rem;
+      }
+
       footer {
         padding-block: 1.5rem;
         text-align: center;
@@ -158,8 +164,10 @@
       </section>
       <section>
         <h2>Projects</h2>
-        <a href="https://github.com/<username>" target="_blank" rel="noopener noreferrer">My GitHub</a>
-        _
+        <div class="links">
+          <a href="https://github.com/<username>" target="_blank" rel="noopener noreferrer">My GitHub</a>
+          <a href="https://drive.google.com/file/d/1GXxTCzJbXDeBVEXXK7cBFMfodfgifxRe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Google Drive file</a>
+        </div>
       </section>
     </main>
     <footer>© 2026 Amit patel</footer>
