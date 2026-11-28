@@ -4,6 +4,137 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Your Name | AI/ML Developer</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-2: #a78bfa;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.6;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 15% 10%, #312e81 0%, transparent 45%),
+          radial-gradient(circle at 85% 80%, #0e7490 0%, transparent 40%),
+          var(--bg);
+      }
+
+      header,
+      main,
+      footer {
+        max-width: 900px;
+        margin-inline: auto;
+        padding-inline: 1.5rem;
+      }
+
+      header {
+        padding-block: 4rem 2rem;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.25rem, 6vw, 3.5rem);
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      header p {
+        margin: 0.5rem 0 0;
+        color: var(--muted);
+      }
+
+      main {
+        display: grid;
+        gap: 1.25rem;
+        padding-block: 1rem 3rem;
+      }
+
+      section {
+        padding: 1.5rem;
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        border-radius: 16px;
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(8px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        transition: transform 0.25s ease, border-color 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      section:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+        box-shadow: 0 16px 40px rgba(56, 189, 248, 0.15);
+      }
+
+      h2 {
+        margin: 0 0 0.75rem;
+        font-size: 1.25rem;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 1.25rem;
+        color: var(--muted);
+      }
+
+      li {
+        margin-block: 0.25rem;
+      }
+
+      li::marker {
+        color: var(--accent);
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        border-bottom: 2px solid transparent;
+        transition: color 0.2s ease, border-color 0.2s ease;
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--accent-2);
+        border-bottom-color: var(--accent-2);
+      }
+
+      footer {
+        padding-block: 1.5rem;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.875rem;
+        border-top: 1px solid rgba(148, 163, 184, 0.2);
+      }
+
+      @media (max-width: 600px) {
+        header {
+          padding-block: 2.5rem 1rem;
+        }
+
+        section {
+          padding: 1.25rem;
+        }
+      }
+    </style>
   </head>
   <body>
     <header>
@@ -27,12 +158,7 @@
       </section>
       <section>
         <h2>Projects</h2>
-        <a
-          href="https://github.com/<username>"
-          target="
-          blank"
-          >My GitHub</a
-        >
+        <a href="https://github.com/<username>" target="_blank" rel="noopener noreferrer">My GitHub</a>
         _
       </section>
     </main>
